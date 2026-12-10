@@ -14,25 +14,40 @@
         height: 200px;
         line-height: 200px;
         text-align: center;
+        cursor: pointer;
 
     }
 </style>
 <body>
-    <div id="area" onclick="clicar()">
+    <div id="area">
              interaja
     </div>
     <script>
         function clicar(){
-            var a = window.document.getElementById('area')
-            a.innerText = 'clicou'
+            var a = window.document.getElementById('area') 
+
+            a.innerText='clicou'
+            a.style.backgroundColor='orange'
+            a.addEventListener('click', clicar)
+            a.addEventListener('mouseenter',entrar)
+            a.addEventListener('mouseout', sair)
         }
 
         function sair (){
             var s = window.document.getElementById('area')
 
-            s.innerText=('saiu')
+            s.innerText='saiu'
+            s.style.backgroundColor='green'
         }
 
+        function entrar(){
+            var e = window.document.getElementById('area')
+
+            e.innerText= 'entrou'
+            e.style.backgroundColor= 'red'
+        }
+       
+        window.onload= clicar
     </script>
 </body>
 </html>
