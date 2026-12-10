@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de cidadania</title>
+</head>
+
+<body>
+    <h1>Sistema de nacionalidade</h1>
+    De onde voçê e ?<input type="text" value="" id="pais">
+    <input type="button" value="verificar" onclick="nacionalidade()">
+
+    <div id="res"></div>
+
+    <script>
+        function nacionalidade() {
+
+            var pais = document.getElementById('pais').value;
+
+            var res = document.getElementById('res');
+
+            if (pais.toLowerCase() == 'brasil') {
+
+                res.innerHTML = 'PARABÉNS! VOCÊ É BRASILEIRO!';
+
+            } else {
+
+                res.innerHTML = 'VOCÊ É ESTRANGEIRO!';
+
+            }
+        }
+    </script>
+</body>
+
+</html>
