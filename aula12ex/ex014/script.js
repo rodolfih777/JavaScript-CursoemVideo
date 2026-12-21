@@ -2,8 +2,9 @@ function carregar() {
     var msg = window.document.getElementById('msg')
     var img = window.document.getElementById('imagem')
     var data = new Date()
-    var hora = 11
-    //var hora = data.getHours()
+    //VARIAVEL ABAIXO UTILIZADA PARA TESTES.
+    //var hora = 11
+    var hora = data.getHours()
     var minutos = String(data.getMinutes()).padStart(2, '0');
     msg.innerHTML = `agora são ${hora} : ${minutos} minutos.`
     if (hora >= 0 && hora < 12) {
